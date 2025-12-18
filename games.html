@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rebellion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="flex flex-col items-center justify-center min-h-screen">
+
+    <!-- Background Particles -->
+    <div class="particles-container"></div>
+
+    <!-- Page 1: Login -->
+    <div id="login-page" class="page active text-center">
+        <h1 class="text-4xl md:text-6xl text-red-600 mb-8 glitch-text">ACCESS TERMINAL</h1>
+        <div class="w-full max-w-sm p-8 bg-gray-900 rounded-xl shadow-2xl border border-gray-700">
+            <input type="text" id="username" placeholder="IDENTIFIER"
+                class="w-full px-4 py-3 bg-gray-800 rounded-lg text-yellow-400 placeholder-gray-500 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500 mb-4">
+            <input type="password" id="password" placeholder="PASSKEY"
+                class="w-full px-4 py-3 bg-gray-800 rounded-lg text-yellow-400 placeholder-gray-500 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500 mb-6">
+            <button id="login-btn"
+                class="fire-container w-full py-3 bg-gray-700 text-yellow-400 font-bold uppercase rounded-lg shadow-md transition-all duration-300 hover:bg-gray-600">
+                <span class="relative z-10">ACCESS</span>
+                <div class="fire-effect"></div>
+            </button>
+            <p id="login-message" class="mt-4 text-red-500"></p>
+        </div>
+    </div>
+
+    <!-- Page 2: Home -->
+    <div id="home-page" class="page text-center">
+        <header class="mb-12">
+            <h1 class="text-4xl md:text-6xl text-yellow-400 glitch-text">REBELLION ARCHIVES</h1>
+            <p class="mt-4 text-sm md:text-base text-gray-400">CLASSIFIED DATA. EYES ONLY.</p>
+        </header>
+
+        <nav class="flex justify-center space-x-4 mb-12">
+            <a href="#"
+                class="fire-container text-lg md:text-xl text-yellow-400 hover:text-red-500 transition-colors duration-300"
+                data-target="home-page">
+                <span class="relative z-10">HOME</span>
+                <div class="fire-effect"></div>
+            </a>
+            <a href="#"
+                class="fire-container text-lg md:text-xl text-yellow-400 hover:text-red-500 transition-colors duration-300"
+                data-target="feedback-page">
+                <span class="relative z-10">FEEDBACK</span>
+                <div class="fire-effect"></div>
+            </a>
+        </nav>
+
+        <main class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+            <div
+                class="fire-container p-6 bg-gray-900 rounded-xl shadow-2xl border border-gray-700 flex flex-col items-start">
+                <h2 class="text-2xl font-bold text-yellow-400 glitch-text mb-2">THE CAPITOL</h2>
+                <p class="mt-2 text-gray-300 mb-4">Generate official Capitol propaganda to better understand their
+                    methods.</p>
+                <textarea id="propaganda-input" rows="3" placeholder="YOUR PROPAGANDA IDEA..."
+                    class="w-full px-4 py-3 bg-gray-800 rounded-lg text-yellow-400 placeholder-gray-500 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500 mb-4"></textarea>
+                <button id="get-propaganda-btn"
+                    class="fire-container py-2 px-4 bg-gray-700 text-yellow-400 font-bold uppercase rounded-lg shadow-md transition-all duration-300 hover:bg-gray-600 mt-auto">
+                    <span class="relative z-10">GENERATE PROPAGANDA ✨</span>
+                    <div class="fire-effect"></div>
+                </button>
+            </div>
+            <div
+                class="fire-container p-6 bg-gray-900 rounded-xl shadow-2xl border border-gray-700 flex flex-col items-start">
+                <h2 class="text-2xl font-bold text-red-500 glitch-text mb-2">REBELLION</h2>
+                <p class="mt-2 text-gray-300 mb-4">Access key strategic intel and inspirational broadcasts.</p>
+                <button id="get-briefing-btn"
+                    class="fire-container py-2 px-4 bg-gray-700 text-yellow-400 font-bold uppercase rounded-lg shadow-md transition-all duration-300 hover:bg-gray-600 mb-2">
+                    <span class="relative z-10">GET BRIEFING ✨</span>
+                    <div class="fire-effect"></div>
+                </button>
+                <textarea id="speech-input" rows="3" placeholder="TOPIC FOR SPEECH..."
+                    class="w-full px-4 py-3 bg-gray-800 rounded-lg text-yellow-400 placeholder-gray-500 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500 mb-4"></textarea>
+                <button id="get-speech-btn"
+                    class="fire-container py-2 px-4 bg-gray-700 text-yellow-400 font-bold uppercase rounded-lg shadow-md transition-all duration-300 hover:bg-gray-600 mb-4">
+                    <span class="relative z-10">GENERATE SPEECH ✨</span>
+                    <div class="fire-effect"></div>
+                </button>
+                <!-- NEW FEATURE: Structured Cipher Key Generation -->
+                <button id="get-cipher-btn"
+                    class="fire-container py-2 px-4 bg-gray-700 text-yellow-400 font-bold uppercase rounded-lg shadow-md transition-all duration-300 hover:bg-gray-600 mt-auto">
+                    <span class="relative z-10">GENERATE CIPHER KEY ✨</span>
+                    <div class="fire-effect"></div>
+                </button>
+            </div>
+            <div
+                class="fire-container p-6 bg-gray-900 rounded-xl shadow-2xl border border-gray-700 flex flex-col items-start">
+                <h2 class="text-2xl font-bold text-yellow-400 glitch-text mb-2">TRIBUTES</h2>
+                <p class="mt-2 text-gray-300 mb-4">Psychological profiles of key tributes from each district. Awaiting
+                    your analysis.</p>
+                <button id="get-dossier-btn"
+                    class="fire-container py-2 px-4 bg-gray-700 text-yellow-400 font-bold uppercase rounded-lg shadow-md transition-all duration-300 hover:bg-gray-600 mt-auto">
+                    <span class="relative z-10">GENERATE DOSSIER ✨</span>
+                    <div class="fire-effect"></div>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Page 3: Feedback -->
+    <div id="feedback-page" class="page text-center">
+        <h1 class="text-4xl md:text-6xl text-red-600 mb-8 glitch-text">TRANSMIT DATA</h1>
+        <div class="w-full max-w-lg p-8 bg-gray-900 rounded-xl shadow-2xl border border-gray-700">
+            <p class="text-gray-400 mb-4">Send an encrypted message to the Mockingjay Network. Be quick. Be discreet.
+            </p>
+            <textarea id="feedback-message" rows="5" placeholder="ENTER MESSAGE HERE..."
+                class="w-full px-4 py-3 bg-gray-800 rounded-lg text-yellow-400 placeholder-gray-500 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-500 mb-6"></textarea>
+            <button id="send-btn"
+                class="fire-container w-full py-3 bg-gray-700 text-red-500 font-bold uppercase rounded-lg shadow-md transition-all duration-300 hover:bg-gray-600">
+                <span class="relative z-10">TRANSMIT MESSAGE</span>
+                <div class="fire-effect"></div>
+            </button>
+            <p id="feedback-message-status" class="mt-4 text-green-500"></p>
+        </div>
+    </div>
+
+    <!-- Modal for Generated Content -->
+    <div id="content-modal" class="modal-overlay hidden">
+        <div class="modal-content text-left">
+            <button id="close-modal-btn"
+                class="absolute top-4 right-4 text-red-500 font-bold text-2xl hover:text-white transition-colors">X</button>
+            <h2 id="modal-title" class="text-3xl text-yellow-400 glitch-text mb-4"></h2>
+            <pre id="modal-content" class="text-gray-300 whitespace-pre-wrap font-mono"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

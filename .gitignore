@@ -1,0 +1,21 @@
+# Node components
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# IDEs/Editors
+.vscode/
+.idea/
+
+# Local backups
+*.bak
+*.tmp

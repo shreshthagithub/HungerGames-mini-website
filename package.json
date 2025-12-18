@@ -1,0 +1,25 @@
+{
+  "name": "hunger-games-rebellion",
+  "version": "1.0.0",
+  "description": "An interactive terminal for the rebellion archives in the world of The Hunger Games.",
+  "main": "games.html",
+  "scripts": {
+    "start": "serve .",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "hunger-games",
+    "rebellion",
+    "mockingjay",
+    "interactive",
+    "terminal"
+  ],
+  "author": "Jains",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "serve": "^14.2.1"
+  }
+}
