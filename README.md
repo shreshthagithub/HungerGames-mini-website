@@ -21,7 +21,7 @@ Welcome to the **Rebellion Archives**, a classified interactive terminal designe
 
 | Login Terminal |
  | :---: |
- <img width="1927" height="1111" alt="Screenshot 2025-12-18 200737" src="https://github.com/user-attachments/assets/a62a754f-2082-45a8-8d10-ad879c2514db" />
+ <img width="1915" height="1069" alt="Screenshot 2025-12-18 200737" src="https://github.com/user-attachments/assets/c55408ea-01b0-4bc5-9941-5eb613b3bd71" />
 
 |Rebellion Dashboard |
 | :---: |
@@ -73,6 +73,7 @@ Found a vulnerability? Report it discreetly as per our [Security Policy](SECURIT
 
 ---
 *May the odds be ever in your favor.*
+
 
 
 
