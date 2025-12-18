@@ -20,11 +20,12 @@ Welcome to the **Rebellion Archives**, a classified interactive terminal designe
 ## 📸 Screenshots
 
 | Login Terminal |
-| :---: |
-| <img width="1927" height="1111" alt="Screenshot 2025-12-18 200737" src="https://github.com/user-attachments/assets/a62a754f-2082-45a8-8d10-ad879c2514db" />
-| Rebellion Dashboard |
+ | :---: |
+ <img width="1927" height="1111" alt="Screenshot 2025-12-18 200737" src="https://github.com/user-attachments/assets/a62a754f-2082-45a8-8d10-ad879c2514db" />
+ | :---: |
+|Rebellion Dashboard |
   <img width="2116" height="1218" alt="Screenshot 2025-12-18 200840" src="https://github.com/user-attachments/assets/9dcd129a-a7d2-44f2-858c-6113de98519d" />
- |
+ 
 
 ## � Getting Started
 
@@ -71,6 +72,7 @@ Found a vulnerability? Report it discreetly as per our [Security Policy](SECURIT
 
 ---
 *May the odds be ever in your favor.*
+
 
 
 
