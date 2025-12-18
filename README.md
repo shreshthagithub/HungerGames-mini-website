@@ -38,7 +38,7 @@ You need a modern web browser and basic knowledge of the district codes.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/hunger-games.git
+   git clone https://github.com/shreshthagithub/HungerGames-mini-website.git
    ```
 2. Navigate to the project directory:
    ```bash
@@ -73,6 +73,7 @@ Found a vulnerability? Report it discreetly as per our [Security Policy](SECURIT
 
 ---
 *May the odds be ever in your favor.*
+
 
 
 
